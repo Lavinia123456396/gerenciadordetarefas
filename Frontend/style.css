@@ -1,0 +1,66 @@
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: white;
+    color: rgb(0, 0, 0);
+} 
+
+header{
+    background-color: rgb(6, 67, 146);
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav button{
+    background-color: none;
+    border: 1px solid #FFFFFF;
+    color: #FFFFFF;
+    padding: 8px;
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+main{
+    padding: 20px;
+
+}
+
+.kanban{
+    display: flex;
+    gap: 20px
+}
+
+.coluna{
+    flex:1;
+    background: rgb(238, 238, 238);
+    padding: 15px;
+    border-radius: 5px;
+    min-height: 500px;
+}
+
+.btn-primary{
+    background-color:rgb(6, 67, 146);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+label{
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input, select, textarea{
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #bbbbbbcc;
+    border-radius: 4px;
+}
+
